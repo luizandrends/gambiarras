@@ -1,0 +1,33 @@
+# Local Terraform directories
+
+.terraform/
+
+# .tfstate files (sensitive data, should be stored in a remote backend)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Exclude all .tfvars files, which might contain sensitive data
+# You should use a remote backend or environment variables for secrets
+# However, many teams track a common `terraform.tfvars` with non-sensitive defaults
+# and ignore specific, sensitive variable files like `secret.tfvars`.
+# Adjust based on your team's practices.
+# *.tfvars
+# *.tfvars.json
+
+# Ignore override files that are not shared
+# *.tfoverride
+# *.tfoverride.json
+
+# Secrets file (if you have a consistent naming convention for secrets)
+secrets.tfvars
+
+# Backup files (optional, as they should be covered by *.tfstate.*)
+*.backup
+
+dist
+node_modules
+npm
+package-lock.json
